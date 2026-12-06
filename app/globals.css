@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Scroll Bar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1EDE4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B08D57;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1F3864;
+}
+
+body {
+  background-color: #FAF8F4;
+  color: #1B2430;
+  font-family: Arial, sans-serif;
+}
+
+.flexer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header,
+.section {
+  padding: 20px;
+}
+
+.button {
+  border: 2px solid #1F3864;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #1F3864;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+  transition: all 0.2s ease;
+}
+
+.button:hover {
+  background-color: #1F3864;
+  color: #FAF8F4;
+}
