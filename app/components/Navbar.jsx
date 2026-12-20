@@ -1,6 +1,7 @@
 "use client";
 import React from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { SITE } from "../lib/site";
 
 const sections = [
@@ -12,13 +13,16 @@ const sections = [
 ];
 
 const Navbar = () => {
-  // Scrolls on the home page; from other pages (like the blog) it goes home first.
+  const router = useRouter();
+
+  // Scrolls on the home page. From other pages (like the blog) it moves to the
+  // home page without reloading the browser, and Next.js then scrolls to the section.
   const scrollToSection = (id) => {
     const element = document.getElementById(id);
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });
     } else {
-      window.location.href = id === "hero" ? "/" : `/#${id}`;
+      router.push(id === "hero" ? "/" : `/#${id}`);
     }
   };
 
