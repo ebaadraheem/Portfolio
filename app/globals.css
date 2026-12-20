@@ -52,3 +52,52 @@ body {
   background-color: #1F3864;
   color: #FAF8F4;
 }
+
+/* Blog post body (on top of Tailwind Typography's "prose") */
+.post-body {
+  --tw-prose-body: #1B2430;
+  --tw-prose-headings: #1F3864;
+  --tw-prose-links: #1F3864;
+  --tw-prose-bold: #1B2430;
+  --tw-prose-quotes: #4A5261;
+  --tw-prose-quote-borders: #B08D57;
+  --tw-prose-bullets: #B08D57;
+  --tw-prose-counters: #B08D57;
+  --tw-prose-hr: #DED8C9;
+  --tw-prose-th-borders: #DED8C9;
+  --tw-prose-td-borders: #DED8C9;
+  --tw-prose-code: #152643;
+  --tw-prose-pre-bg: #152643;
+  --tw-prose-pre-code: #F1EDE4;
+}
+.post-body h1,
+.post-body h2,
+.post-body h3,
+.post-body h4 {
+  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+}
+.post-body a:hover {
+  color: #B08D57;
+}
+.post-body :not(pre) > code {
+  background: #F1EDE4;
+  padding: 0.15em 0.35em;
+  border-radius: 4px;
+  font-weight: 500;
+}
+.post-body :not(pre) > code::before,
+.post-body :not(pre) > code::after {
+  content: none;
+}
+.post-body img {
+  border-radius: 6px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.post-body table {
+  display: block;
+  overflow-x: auto;
+}
+.post-body iframe {
+  max-width: 100%;
+}
